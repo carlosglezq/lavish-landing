@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Lavish Nature | Florería en Aguascalientes</title>
+<meta name="description" content="Lavish Nature: floristería en Aguascalientes. Simpleza y elegancia en cada pétalo. Bouquets, detalles florales y entregas. Pide por WhatsApp.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FBF8EF;
+    --butter:#FBF3B9;
+    --butter-2:#F5E88E;
+    --ink:#1B1A17;
+    --muted:#5E5B52;
+    --sky:#1F4E9C;
+    --sky-dark:#14366F;
+    --line:rgba(27,26,23,.14);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Jost,system-ui,sans-serif;font-weight:400;background:var(--cream);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  .wrap{width:min(1140px,92%);margin-inline:auto}
+  h1,h2,h3{font-family:Cinzel,serif;font-weight:500;letter-spacing:.06em;line-height:1.1}
+  .serif-it{font-family:"EB Garamond",serif;font-style:italic;font-weight:400;letter-spacing:0;text-transform:none}
+  .eyebrow{font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;font-weight:500;color:var(--muted)}
+  .btn{display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 1.7rem;border-radius:999px;font-size:.92rem;font-weight:500;text-decoration:none;transition:transform .2s,background .2s,color .2s;border:1.5px solid var(--ink)}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-ink{background:var(--ink);color:var(--cream)}
+  .btn-ink:hover{background:#000}
+  .btn-ghost:hover{background:var(--ink);color:var(--cream)}
+  .btn svg{width:20px;height:20px;flex:none}
+
+  /* Dashed bee flight path */
+  .path{position:absolute;pointer-events:none;fill:none;stroke:var(--ink);stroke-width:2.2;stroke-dasharray:9 9;stroke-linecap:round;opacity:.55}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(251,248,239,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav{display:flex;justify-content:space-between;align-items:center;height:76px}
+  .brand{display:flex;align-items:center;gap:.8rem;text-decoration:none}
+  .brand img{height:38px;width:auto}
+  .brand span{font-family:Cinzel,serif;font-size:1.15rem;letter-spacing:.18em}
+  .links{display:flex;gap:2rem;align-items:center;font-size:.9rem}
+  .links a{text-decoration:none}
+  .links a:not(.btn):hover{text-decoration:underline;text-underline-offset:4px}
+  .links .btn{padding:.55rem 1.2rem}
+  @media (max-width:820px){.links a:not(.btn){display:none}}
+
+  /* Hero */
+  .hero{position:relative;background:var(--butter);overflow:hidden;padding:4.5rem 0 5rem}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:3.5rem;align-items:center;position:relative;z-index:1}
+  .hero-logo{width:170px;margin-bottom:1.6rem}
+  .hero h1{font-size:clamp(2.6rem,5.6vw,4.6rem)}
+  .hero h1 .serif-it{display:block;font-size:.62em;margin-top:.6rem}
+  .hero p{font-size:1.1rem;color:var(--muted);max-width:29rem;margin:1.5rem 0 2.2rem}
+  .hero .actions{display:flex;flex-wrap:wrap;gap:.9rem}
+  .hero-photo{position:relative;justify-self:end;width:min(440px,100%)}
+  .hero-photo .frame{border-radius:220px 220px 10px 10px;overflow:hidden;aspect-ratio:3/4;border:1.5px solid var(--ink);padding:10px;background:var(--cream)}
+  .hero-photo .frame img{width:100%;height:100%;object-fit:cover;border-radius:210px 210px 4px 4px}
+  .hero-photo .bee{position:absolute;width:92px;left:-40px;top:70px;transform:rotate(-18deg)}
+  @media (max-width:880px){.hero .wrap{grid-template-columns:1fr}.hero-photo{justify-self:center}.hero-photo .bee{left:-10px}}
+
+  section{padding:6rem 0;position:relative}
+  .head{text-align:center;max-width:38rem;margin:0 auto 3.4rem}
+  .head h2{font-size:clamp(2rem,4vw,3rem);margin:.6rem 0 .9rem}
+  .head p{color:var(--muted)}
+
+  /* Bouquets */
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+  .item{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px;transition:transform .3s,box-shadow .3s}
+  .item:hover{transform:translateY(-5px);box-shadow:0 22px 40px -26px rgba(27,26,23,.5)}
+  .item .ph{aspect-ratio:4/5;overflow:hidden;border-radius:6px}
+  .item img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+  .item:hover img{transform:scale(1.05)}
+  .item .meta{display:flex;justify-content:space-between;align-items:center;padding:.9rem .4rem .3rem}
+  .item h3{font-size:1rem;letter-spacing:.12em}
+  .item a{font-size:.85rem;text-decoration:none;border-bottom:1px solid var(--ink)}
+  .center{text-align:center;margin-top:2.8rem}
+  @media (max-width:880px){.grid{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:520px){.grid{grid-template-columns:1fr}}
+
+  /* Sky strip */
+  .sky{background:var(--sky);color:#fff;overflow:hidden}
+  .sky .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:3.5rem;align-items:center}
+  .sky h2{font-size:clamp(2.2rem,4.4vw,3.4rem)}
+  .sky h2 .serif-it{display:block;font-size:.7em;margin-top:.5rem;color:var(--butter)}
+  .sky p{opacity:.85;margin:1.3rem 0 2rem;max-width:26rem}
+  .sky .btn{border-color:#fff;color:#fff}
+  .sky .btn:hover{background:#fff;color:var(--sky-dark)}
+  .sky .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+  .sky .trio img{aspect-ratio:3/5;object-fit:cover;border-radius:999px 999px 8px 8px;width:100%}
+  .sky .trio img:nth-child(2){transform:translateY(-28px)}
+  @media (max-width:880px){.sky .wrap{grid-template-columns:1fr}}
+
+  /* Services */
+  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+  .svc{background:var(--butter);border-radius:10px;padding:2.4rem 2rem;position:relative;overflow:hidden}
+  .svc .ic{width:62px;height:62px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;margin-bottom:1.4rem;background:var(--cream)}
+  .svc .ic svg{width:30px;height:30px;stroke:var(--ink);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+  .svc h3{font-size:1.3rem;margin-bottom:.6rem}
+  .svc p{color:var(--muted);font-size:.95rem}
+  @media (max-width:820px){.services{grid-template-columns:1fr}}
+
+  /* Steps */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;position:relative}
+  .step{text-align:center;padding:0 1rem}
+  .step .n{font-family:"EB Garamond",serif;font-style:italic;font-size:3rem;line-height:1;display:block;margin-bottom:.6rem}
+  .step h3{font-size:1.15rem;margin-bottom:.5rem}
+  .step p{color:var(--muted);font-size:.95rem}
+  @media (max-width:760px){.steps{grid-template-columns:1fr}}
+
+  /* CTA */
+  .cta{background:var(--ink);color:var(--cream);text-align:center;overflow:hidden}
+  .cta img{width:120px;margin:0 auto 1.6rem;filter:invert(1)}
+  .cta h2{font-size:clamp(2rem,4.4vw,3.4rem);margin-bottom:1rem}
+  .cta h2 .serif-it{color:var(--butter)}
+  .cta p{opacity:.8;margin-bottom:2.2rem}
+  .cta .btn{background:var(--butter);color:var(--ink);border-color:var(--butter)}
+  .cta .path{stroke:var(--cream);opacity:.3}
+
+  footer{padding:2.5rem 0;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line)}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+  footer .brand img{height:28px}
+  footer .brand span{font-size:.95rem}
+  footer nav{height:auto;gap:1.5rem}
+  footer nav a{text-decoration:none}
+  footer nav a:hover{text-decoration:underline}
+
+  .wa-float{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(37,211,102,.6);transition:transform .2s}
+  .wa-float:hover{transform:scale(1.08)}
+  .wa-float svg{width:32px;height:32px}
+
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.48.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.79-1.31l-.34-.2-3.56.93.95-3.47-.22-.36A9.37 9.37 0 0 1 2.64 12C2.65 6.82 6.86 2.6 12.05 2.6c2.51 0 4.87.98 6.64 2.76a9.32 9.32 0 0 1 2.75 6.64c0 5.18-4.22 9.4-9.39 9.4m8-17.4A11.27 11.27 0 0 0 12.05.75C5.82.75.75 5.82.75 12.050c0 1.99.52 3.94 1.51 5.65L.65 23.25l5.67-1.49a11.3 11.3 0 0 0 5.73 1.46c6.23 0 11.3-5.07 11.3-11.3 0-3.02-1.17-5.86-3.3-8"/></symbol>
+</svg>
+
+<header>
+  <nav class="wrap">
+    <a class="brand" href="#inicio" aria-label="Lavish Nature, inicio"><img src="img/logo.png" alt=""><span>LAVISH NATURE</span></a>
+    <div class="links">
+      <a href="#bouquets">Bouquets</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#pedido">Cómo pedir</a>
+      <a class="btn btn-ink" href="https://wa.me/524491971374?text=Hola%20Lavish%20Nature%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">Pedir</a>
+    </div>
+  </nav>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <svg class="path" viewBox="0 0 1400 600" preserveAspectRatio="none" style="inset:0;width:100%;height:100%"><path d="M640 640 C 700 470, 620 330, 700 250 S 800 300, 760 230 S 900 40, 1100 110 S 1330 380, 1430 260"/></svg>
+    <div class="wrap">
+      <div class="reveal">
+        <img class="hero-logo" src="img/logo.png" alt="Logotipo de Lavish Nature: abeja con alas de flores">
+        <span class="eyebrow">Floristería · Aguascalientes</span>
+        <h1>Lavish Nature <span class="serif-it">Simpleza y elegancia en cada pétalo</span></h1>
+        <p>Bouquets y detalles florales hechos a mano con flor fresca, listos para entregar en Aguascalientes.</p>
+        <div class="actions">
+          <a class="btn btn-ink" href="https://wa.me/524491971374?text=Hola%20Lavish%20Nature%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Pide por WhatsApp</a>
+          <a class="btn btn-ghost" href="https://www.canva.com/design/DAGsap1l4B0/_labvzFJTQcEoUEostmmtg/view" target="_blank" rel="noopener">Ver catálogo 2026</a>
+        </div>
+      </div>
+      <div class="hero-photo reveal">
+        <div class="frame"><img src="img/post9.jpg" alt="Bouquet de rosas rosas, lilis y orquídeas blancas bajo el cielo"></div>
+        <img class="bee" src="img/logo.png" alt="">
+      </div>
+    </div>
+  </section>
+
+  <section id="bouquets">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="eyebrow">Bouquets</span>
+        <h2>Hechos <span class="serif-it">a mano, pétalo a pétalo</span></h2>
+        <p>Algunos de nuestros bouquets más recientes. Cada uno se arma con la flor más fresca de la temporada.</p>
+      </div>
+      <div class="grid">
+        <article class="item reveal"><div class="ph"><img src="img/post7.jpg" alt="Bouquet de claveles en tonos rosa y vino" loading="lazy"></div><div class="meta"><h3>Rosé</h3><a href="https://wa.me/524491971374?text=Hola%2C%20me%20interesa%20un%20bouquet%20como%20el%20Ros%C3%A9" target="_blank" rel="noopener">Pedir</a></div></article>
+        <article class="item reveal"><div class="ph"><img src="img/post10.jpg" alt="Bouquet de rosas rojas con moño y eucalipto" loading="lazy"></div><div class="meta"><h3>Rojo eterno</h3><a href="https://wa.me/524491971374?text=Hola%2C%20me%20interesa%20un%20bouquet%20como%20el%20Rojo%20eterno" target="_blank" rel="noopener">Pedir</a></div></article>
+        <article class="item reveal"><div class="ph"><img src="img/post8.jpg" alt="Bouquet de lilis amarillas y blancas" loading="lazy"></div><div class="meta"><h3>Luz</h3><a href="https://wa.me/524491971374?text=Hola%2C%20me%20interesa%20un%20bouquet%20como%20el%20Luz" target="_blank" rel="noopener">Pedir</a></div></article>
+        <article class="item reveal"><div class="ph"><img src="img/post11.jpg" alt="Bouquet de gerberas naranjas y rosas" loading="lazy"></div><div class="meta"><h3>Atardecer</h3><a href="https://wa.me/524491971374?text=Hola%2C%20me%20interesa%20un%20bouquet%20como%20el%20Atardecer" target="_blank" rel="noopener">Pedir</a></div></article>
+        <article class="item reveal"><div class="ph"><img src="img/post15.jpg" alt="Bouquet de girasoles y margaritas con moño dorado" loading="lazy"></div><div class="meta"><h3>Girasol</h3><a href="https://wa.me/524491971374?text=Hola%2C%20me%20interesa%20un%20bouquet%20como%20el%20Girasol" target="_blank" rel="noopener">Pedir</a></div></article>
+        <article class="item reveal"><div class="ph"><img src="img/post17.jpg" alt="Bouquet grande de rosas rosas" loading="lazy"></div><div class="meta"><h3>Jardín rosa</h3><a href="https://wa.me/524491971374?text=Hola%2C%20me%20interesa%20un%20bouquet%20como%20el%20Jard%C3%ADn%20rosa" target="_blank" rel="noopener">Pedir</a></div></article>
+      </div>
+      <div class="center reveal"><a class="btn btn-ghost" href="https://www.canva.com/design/DAGsap1l4B0/_labvzFJTQcEoUEostmmtg/view" target="_blank" rel="noopener">Ver catálogo completo con precios</a></div>
+    </div>
+  </section>
+
+  <section class="sky">
+    <div class="wrap">
+      <div class="reveal">
+        <span class="eyebrow" style="color:var(--butter)">Detalle floral</span>
+        <h2>A veces basta <span class="serif-it">una sola flor</span></h2>
+        <p>Una gerbera, una rosa, un detalle pequeño para decir mucho. También armamos detalles florales para cualquier día.</p>
+        <a class="btn" href="https://wa.me/524491971374?text=Hola%20Lavish%20Nature%2C%20quiero%20un%20detalle%20floral" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Pide un detalle</a>
+      </div>
+      <div class="trio reveal">
+        <img src="img/post6.jpg" alt="Gerbera naranja contra el cielo azul" loading="lazy">
+        <img src="img/post16.jpg" alt="Gerbera rosa contra el cielo azul" loading="lazy">
+        <img src="img/post12.jpg" alt="Anémona roja contra el cielo azul" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="servicios">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="eyebrow">Servicios</span>
+        <h2>Lo que <span class="serif-it">hacemos</span></h2>
+      </div>
+      <div class="services">
+        <div class="svc reveal">
+          <div class="ic"><svg viewBox="0 0 32 32"><path d="M16 30V14"/><path d="M16 14c-4 0-7-3-7-7 4 0 7 3 7 7zM16 14c4 0 7-3 7-7-4 0-7 3-7 7z"/><path d="M10 20l6 4 6-4-3 10h-6z"/></svg></div>
+          <h3>Bouquets</h3><p>Ramos en papel coreano con flor de temporada: rosas, lilis, gerberas, girasoles y más.</p>
+        </div>
+        <div class="svc reveal">
+          <div class="ic"><svg viewBox="0 0 32 32"><circle cx="16" cy="11" r="3"/><path d="M16 4c2 0 3 2 3 4M16 4c-2 0-3 2-3 4M23 11c0 2-2 3-4 3M9 11c0 2 2 3 4 3M16 18c-2 0-3-2-3-4M16 18c2 0 3-2 3-4"/><path d="M16 18v12"/></svg></div>
+          <h3>Detalle floral</h3><p>Flores sueltas y detalles pequeños para sorprender sin necesidad de una gran ocasión.</p>
+        </div>
+        <div class="svc reveal">
+          <div class="ic"><svg viewBox="0 0 32 32"><path d="M3 22c4-10 9 2 13-6s9-6 13-10" stroke-dasharray="2.5 3"/><path d="M24 6l5 0 0 5"/></svg></div>
+          <h3>Entregas</h3><p>Llevamos tu pedido a domicilio en Aguascalientes. Consulta zonas y costo por WhatsApp.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pedido" style="padding-top:0">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="eyebrow">Cómo pedir</span>
+        <h2>Tu pedido <span class="serif-it">en tres pasos</span></h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><span class="n">i.</span><h3>Elige</h3><p>Revisa el catálogo 2026 o mándanos una foto de lo que imaginas.</p></div>
+        <div class="step reveal"><span class="n">ii.</span><h3>Escríbenos</h3><p>Por WhatsApp al 449 197 1374 o por DM en Instagram, con fecha y dirección.</p></div>
+        <div class="step reveal"><span class="n">iii.</span><h3>Recibe</h3><p>Armamos tu bouquet ese día y lo entregamos fresco a quien tú quieras.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <svg class="path" viewBox="0 0 1400 400" preserveAspectRatio="none" style="inset:0;width:100%;height:100%"><path d="M-20 330 C 220 380, 300 120, 520 170 S 700 330, 640 260 S 760 90, 980 120 S 1300 300, 1430 90"/></svg>
+    <div class="wrap reveal" style="position:relative">
+      <img src="img/logo.png" alt="">
+      <h2>Haz feliz a alguien <span class="serif-it">hoy</span></h2>
+      <p>Escríbenos y te ayudamos a elegir el bouquet perfecto.</p>
+      <a class="btn" href="https://wa.me/524491971374?text=Hola%20Lavish%20Nature%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>449 197 1374</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#inicio"><img src="img/logo.png" alt=""><span>LAVISH NATURE</span></a>
+    <span>Floristería en Aguascalientes · © <span id="y"></span> Lavish Nature</span>
+    <nav>
+      <a href="https://www.instagram.com/lavish_naturee/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://wa.me/524491971374" target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/524491971374?text=Hola%20Lavish%20Nature%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener" aria-label="Pide por WhatsApp"><svg viewBox="0 0 24 24"><use href="#wa"/></svg></a>
+
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
